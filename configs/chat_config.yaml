@@ -1,0 +1,27 @@
+# 对话应用配置
+persona_file: configs/persona.yaml
+
+model:
+  model_name_or_path: models/base/Qwen2.5-7B-Instruct
+  adapter_name_or_path: models/release/luchen-lora
+  template: qwen
+  finetuning_type: lora
+  trust_remote_code: true
+  infer_backend: huggingface
+  quantization_bit: 4
+
+generation:
+  max_new_tokens: 256
+  temperature: 0.7
+  top_p: 0.9
+  repetition_penalty: 1.1
+
+chat:
+  max_history_turns: 6
+  title: 陆辰 · AI男友
+  description: 基于 Qwen2.5-7B 微调，checkpoint-20（eval loss 最优附近）
+
+server:
+  host: 127.0.0.1
+  port: 7860
+  share: false

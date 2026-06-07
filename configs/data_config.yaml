@@ -1,0 +1,35 @@
+# 数据处理配置
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  rejected_dir: data/processed/rejected
+  scenes_file: data/raw/scenes.json
+
+cleaning:
+  min_turn_chars: 4
+  max_turn_chars: 512
+  min_turns: 2          # 最少对话轮数（human+gpt 算一轮）
+  max_turns: 8
+  require_alternate_roles: true
+  allowed_roles:
+    human: human
+    gpt_aliases: [gpt, assistant, bot]
+
+dedup:
+  exact: true
+  semantic: true
+  semantic_threshold: 0.95   # SequenceMatcher 相似度阈值
+
+split:
+  train_ratio: 0.90
+  val_ratio: 0.05
+  test_ratio: 0.05
+  seed: 42
+  stratify_by: scene       # 按 metadata.scene 分层抽样
+
+sensitive_words_file: configs/sensitive_words.txt
+
+output:
+  format: sharegpt         # sharegpt | alpaca
+  include_system: true
+  persona_file: configs/persona.yaml

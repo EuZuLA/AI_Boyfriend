@@ -1,0 +1,90 @@
+{
+  "raw_count": 40,
+  "accepted_count": 40,
+  "rejected_count": 0,
+  "splits": {
+    "train": {
+      "count": 20,
+      "scenes": {
+        "praise": 1,
+        "anniversary": 1,
+        "game": 1,
+        "insomnia": 1,
+        "comfort": 1,
+        "miss_you": 1,
+        "daily_share": 1,
+        "low_mood": 1,
+        "holiday": 1,
+        "care": 1,
+        "coquettish": 1,
+        "future": 1,
+        "boundary": 1,
+        "apology": 1,
+        "jealous": 1,
+        "date_plan": 1,
+        "anxiety": 1,
+        "teasing": 1,
+        "encourage": 1,
+        "greeting": 1
+      },
+      "turns_per_sample": {
+        "min": 2,
+        "max": 2,
+        "avg": 2.0
+      },
+      "human_turn_chars": {
+        "min": 4,
+        "max": 16,
+        "avg": 8.25
+      },
+      "gpt_turn_chars": {
+        "min": 20,
+        "max": 42,
+        "avg": 29.27
+      }
+    },
+    "val": {
+      "count": 0
+    },
+    "test": {
+      "count": 20,
+      "scenes": {
+        "holiday": 1,
+        "comfort": 1,
+        "daily_share": 1,
+        "anniversary": 1,
+        "care": 1,
+        "date_plan": 1,
+        "insomnia": 1,
+        "greeting": 1,
+        "coquettish": 1,
+        "future": 1,
+        "game": 1,
+        "encourage": 1,
+        "miss_you": 1,
+        "anxiety": 1,
+        "teasing": 1,
+        "low_mood": 1,
+        "jealous": 1,
+        "boundary": 1,
+        "apology": 1,
+        "praise": 1
+      },
+      "turns_per_sample": {
+        "min": 2,
+        "max": 2,
+        "avg": 2.0
+      },
+      "human_turn_chars": {
+        "min": 4,
+        "max": 18,
+        "avg": 8.55
+      },
+      "gpt_turn_chars": {
+        "min": 19,
+        "max": 38,
+        "avg": 28.68
+      }
+    }
+  }
+}

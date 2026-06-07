@@ -1,0 +1,66 @@
+# AI男友 — Qwen2.5-7B QLoRA 监督微调（主配置）
+# 运行前: python scripts/train/prepare_llamafactory.py
+# 启动训练: python scripts/train/launch_train.py
+# SwanLab: 设置环境变量 SWANLAB_API_KEY，或使用 swanlab login
+
+### model
+# 本地路径优先，避免 HuggingFace 直连超时；未下载时先运行 scripts/train/download_model.ps1
+model_name_or_path: models/base/Qwen2.5-7B-Instruct
+trust_remote_code: true
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.05
+lora_target: all
+quantization_bit: 4
+quantization_method: bitsandbytes
+double_quantization: true
+gradient_checkpointing: true
+
+### dataset
+dataset_dir: data/llamafactory
+dataset: boyfriend_train
+eval_dataset: boyfriend_eval
+template: qwen
+cutoff_len: 1024
+max_samples: 100000
+overwrite_cache: true
+preprocessing_num_workers: 1
+dataloader_num_workers: 0
+
+### output
+output_dir: models/checkpoints/qwen2.5-7b-boyfriend-qlora
+logging_steps: 5
+save_steps: 10
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+report_to: none
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+num_train_epochs: 20.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+optim: paged_adamw_8bit
+bf16: true
+fp16: false
+ddp_timeout: 180000000
+resume_from_checkpoint: null
+
+### eval
+per_device_eval_batch_size: 1
+eval_strategy: epoch
+eval_on_start: false
+
+### swanlab
+use_swanlab: true
+swanlab_project: ai-boyfriend
+swanlab_run_name: qwen2.5-7b-boyfriend-qlora
+swanlab_mode: cloud

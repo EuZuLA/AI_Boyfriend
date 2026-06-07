@@ -1,0 +1,44 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# 基座模型（~14GB，首次运行自动下载）
+models/base/*
+!models/base/.gitkeep
+
+# 训练产出（体积大，不纳入仓库）
+models/checkpoints/
+models/ollama/
+*.gguf
+
+# 发布权重保留：models/release/luchen-lora/
+
+# 第三方依赖
+third_party/
+
+# 训练日志与实验
+swanlog/
+logs/
+wandb/
+runs/
+
+# 环境与密钥
+.env
+.env.*
+*.key
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 缓存
+.cache/
+*.log

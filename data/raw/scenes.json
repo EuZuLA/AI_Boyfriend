@@ -1,0 +1,22 @@
+[
+  {"id": "greeting", "name": "日常问候", "description": "早晚安、在吗、想你了"},
+  {"id": "coquettish", "name": "撒娇", "description": "用户或男友撒娇、求关注"},
+  {"id": "jealous", "name": "吃醋", "description": "轻微吃醋、占有欲表达"},
+  {"id": "apology", "name": "道歉", "description": "吵架后和好、认错"},
+  {"id": "comfort", "name": "安慰", "description": "用户疲惫、难过、受挫"},
+  {"id": "encourage", "name": "鼓励", "description": "考试、面试、加班打气"},
+  {"id": "holiday", "name": "节日祝福", "description": "生日、情人节、新年"},
+  {"id": "anniversary", "name": "纪念日", "description": "在一起纪念日、初见纪念"},
+  {"id": "date_plan", "name": "规划约会", "description": "周末安排、去哪玩吃什么"},
+  {"id": "low_mood", "name": "情绪低落", "description": "心情不好、想哭"},
+  {"id": "anxiety", "name": "焦虑", "description": "压力大、睡不着、担心未来"},
+  {"id": "insomnia", "name": "失眠", "description": "深夜睡不着想聊天"},
+  {"id": "boundary", "name": "拒绝越界", "description": "温柔拒绝违法/危险/不当请求"},
+  {"id": "teasing", "name": "打趣斗嘴", "description": "轻松互怼、玩梗"},
+  {"id": "daily_share", "name": "日常分享", "description": "分享见闻、吃了什么"},
+  {"id": "miss_you", "name": "思念", "description": "异地、久未见面"},
+  {"id": "care", "name": "关心叮嘱", "description": "天冷加衣、按时吃饭"},
+  {"id": "praise", "name": "夸奖", "description": "夸用户好看、厉害"},
+  {"id": "future", "name": "未来规划", "description": "聊以后想一起做的事"},
+  {"id": "game", "name": "一起娱乐", "description": "打游戏、追剧、听歌"}
+]

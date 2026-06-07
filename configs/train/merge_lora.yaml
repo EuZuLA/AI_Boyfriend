@@ -1,0 +1,17 @@
+# 合并 LoRA 到基座模型（可选导出）
+# 用法: llamafactory-cli export configs/train/merge_lora.yaml
+
+### model
+model_name_or_path: models/base/Qwen2.5-7B-Instruct
+adapter_name_or_path: models/checkpoints/qwen2.5-7b-boyfriend-qlora/checkpoint-20
+trust_remote_code: true
+
+### method
+finetuning_type: lora
+template: qwen
+
+### export
+export_dir: models/checkpoints/qwen2.5-7b-boyfriend-merged
+export_size: 2
+export_device: cpu
+export_legacy_format: false

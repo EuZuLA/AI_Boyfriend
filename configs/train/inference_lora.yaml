@@ -1,0 +1,18 @@
+# 加载 LoRA 权重进行对话测试
+# 用法: llamafactory-cli chat configs/train/inference_lora.yaml
+
+### model
+model_name_or_path: models/base/Qwen2.5-7B-Instruct
+adapter_name_or_path: models/release/luchen-lora
+trust_remote_code: true
+
+### method
+finetuning_type: lora
+template: qwen
+
+### infer
+infer_backend: huggingface
+max_new_tokens: 256
+temperature: 0.7
+top_p: 0.9
+repetition_penalty: 1.1
